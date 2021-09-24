@@ -4,6 +4,8 @@ Python
 Questions to be addressed
 - How to create Object instances from within a function?
 -Pros / Cons of dictionaries / lists
+
+
 =====
 key value pairs / indexed values
    - We're using dictionaries for the second question. Maybe we should stick with the lists for number 1 so we have a list of the relevant functions of both?

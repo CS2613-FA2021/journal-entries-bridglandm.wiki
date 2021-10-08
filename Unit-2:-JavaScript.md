@@ -1,4 +1,4 @@
-Here are a few resources and links to articles that might be helpful :
+Here are a few resources and links to articles that may or may not be helpful :
 
 [Async Examples](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Asynchronous/Async_await)
 
@@ -15,18 +15,6 @@ Although, as with any language there are caveats and indosyncracies that separat
 *   No printf key-word (or local varient), instead uses console.log or alert functions.
 
 *   And of course.. it is often embedded in HTML.
-`<!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="utf-8">
-    <title>My test page</title>
-  </head>
-  <body>
-    <img src="example.png" alt="My test image">
-    <script src = "common.js">
-    </script> 
-  </body>
-</html> `
 
 And funny, it's one of the only examples of front-end languages (excluding the obvious CSS) that I could find that does so.
 There are a few back-end languages that use this <snippit> </snippit> format (PHP, Ruby) but JS is largely unique.

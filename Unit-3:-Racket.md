@@ -53,5 +53,7 @@ However, the 'content' of the function remains to be determined when twice gets 
 <h3>Refences</h3>
 
 [Naughty Dog Inc.](http://cufp.org/2011/functional-mzscheme-dsls-game-development.html)
+
 [Syntax](https://docs.racket-lang.org/guide/syntax-overview.html)
+
 [Modules](https://docs.racket-lang.org/guide/More_Libraries.html)

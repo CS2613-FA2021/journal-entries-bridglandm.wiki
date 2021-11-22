@@ -31,7 +31,7 @@ Imperative (or procedural) - While things like loops and conditionals require a 
 Functional - Having said that, Racket supports functions or definitions that allow us to automate the repetitious parts of our program by standardising inputs, outputs, and how to get from one to the other.
 
 
-<h2> Data sTructures and Libraries </h2>
+<h2> Data Structures and Libraries </h2>
 
 Libraries are selected at the beginning of a script with a bash line.
 '''

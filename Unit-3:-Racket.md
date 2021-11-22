@@ -9,14 +9,14 @@ It's been used for research, can create and manage visual displays, and has even
 Rather than a signature and a function body Racket uses S-expressions, parenthesized doublets and triplets (or even more) of data and source code. There's syntax involved, but it's less piece-wise and structure driven than other languages, having a more interwoven approach.
 
 For example:
-'''
+```
 (define            ; tells the compiler that we're creating a function
   (aFunction a b)  ; names the function and parameters
     (
        ; code involving a and b
     )
 )                  ; closes the definition
-'''
+```
 
 <h2> Supported Paradigms </h2>
 
@@ -34,26 +34,26 @@ Functional - Having said that, Racket supports functions or definitions that all
 <h2> Data Structures and Libraries </h2>
 
 Libraries are selected at the beginning of a script with a bash line.
-'''
+```
 #racket/pict  ; a toolset for drawing pictures, with a greater amount of abstraction than racket/draw.
-'''
-'''
+```
+```
 #lang slideshow   ; a superset of the racket language, housing tools for graphics beyond the ones incorporated with draw and pict.
-'''
+```
 
-'''
+```
 #racket/base
 (require ffi/unsafe)   ; an interface for accessing non-native libraries regularly those provided by C.
-'''
+```
 
 
 <h2> Under the Hood </h2>
 
 Racket has rules governing how the parameters passed in are to be interpreted. For example, in the definition:
-'''
+```
 (define (twice f v)
   (f (f v)))
-'''
+```
 the f must be a function because in it's runtime call it gets assigned a parameter itself.
 
 However, the 'content' of the function remains to be determined when twice gets called.

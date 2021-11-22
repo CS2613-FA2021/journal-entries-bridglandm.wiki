@@ -20,7 +20,16 @@ For example:
 
 <h2> Supported Paradigms </h2>
 
-Racket has a little bit of everything. 
+Racket has a little bit of everything (except loops).
+
+Concurrent - Similar to the parallel computing we practiced in JavaScript, this paradigm also involves more than one process being executed at a time. However, while parallel computing issues individual instructions, concurrent behaves akin to declaritive programming in that chunks of code can all exectue in tandem. Interestingly, this does not have to occur on multiple processors; the processes can share time slices on one until completion.
+
+ObjectOriented - Racket supports objects and all the higher level object extensibilty that most modern programming languages have: inheritance, polymorphism, and abstraction.
+
+Imperative (or procedural) - While things like loops and conditionals require a little more more wrangling than other languages, Racket is still a very piece by piece process. Where declarative programming would allow us the option of specifing 'what' needs to happen, with an imperative paradigm we must specify 'how' we will go about it.
+
+Functional - Having said that, Racket supports functions or definitions that allow us to automate the repetitious parts of our program by standardising inputs, outputs, and how to get from one to the other.
+
 
 <h2> Data sTructures and Libraries </h2>
 

@@ -35,10 +35,10 @@ Functional - Having said that, Racket supports functions or definitions that all
 
 Libraries are selected at the beginning of a script with a bash line.
 ```
-#racket/pict  ; a toolset for drawing pictures, with a greater amount of abstraction than racket/draw.
-```
-```
 #lang slideshow   ; a superset of the racket language, housing tools for graphics beyond the ones incorporated with draw and pict.
+```
+```
+#racket/pict  ; a toolset for drawing pictures, with a greater amount of abstraction than racket/draw.
 ```
 
 ```
